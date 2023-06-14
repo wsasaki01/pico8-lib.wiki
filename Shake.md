@@ -1,4 +1,4 @@
-# [shake.lua](https://github.com/wsasaki01/pico8-lib/blob/main/shake/shake.lua)
+# [`shake(cx, cy)`](https://github.com/wsasaki01/pico8-lib/blob/main/shake/shake.lua)
 Shake the screen.
 
 ![shake](https://github.com/wsasaki01/pico8-lib/assets/65739117/06c188bf-3605-421d-b474-3a3aa877e3b4)
