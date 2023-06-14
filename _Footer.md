@@ -1,1 +1,1 @@
-Return to home
+[Return to Wiki Home](https://github.com/wsasaki01/pico8-lib/wiki)
