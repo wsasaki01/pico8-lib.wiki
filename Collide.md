@@ -12,6 +12,9 @@ None
 - `x2`,`y2`: top left coords of hitbox 2
 - `w2`,`h2`: width and height (in pixels) of hitbox 2
 
+## Use
+Insert `collide(x1, y1, w1, h1, x2, y2, w2, h2)`.
+
 ## Return value
 - `true` if boxes are colliding
 - `false` if boxes are not colliding
