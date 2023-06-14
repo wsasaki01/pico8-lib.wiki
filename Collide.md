@@ -20,3 +20,6 @@ Insert `collide(x1, y1, w1, h1, x2, y2, w2, h2)`.
 ## Return value
 - `true` if boxes are colliding
 - `false` if boxes are not colliding
+
+## Full function
+See annotated, formatted version [here](https://github.com/wsasaki01/pico8-lib/blob/main/collide/collide-full.lua).
