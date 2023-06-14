@@ -32,3 +32,6 @@ end
 
 ## Return value
 None
+
+## Full function
+See annotated, formatted version [here](https://github.com/wsasaki01/pico8-lib/blob/main/shake/shake-full.lua).
