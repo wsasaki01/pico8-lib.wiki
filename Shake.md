@@ -4,7 +4,7 @@ Shake the screen.
 ![shake](https://github.com/wsasaki01/pico8-lib/assets/65739117/06c188bf-3605-421d-b474-3a3aa877e3b4)
 
 ## Prerequisites
-Global `float`: `shake_strength`
+Global `float`: `sh_str`
 
 ## Parameters
 - `cx`,`cy`: top left camera coords
@@ -14,7 +14,7 @@ For `cx` and `cy`:
 - Use `0` and `0` if your game doesn't have camera movement
 - Use pre-saved camera coords if otherwise applicable
 
-Initialise `shake_strength` at `0` in `_init()`.
+Initialise `sh_str` at `0` in `_init()`.
 
 Insert `shake(cx, cy)` in `draw()` (after `cls()` if present).
 
