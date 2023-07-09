@@ -21,5 +21,24 @@ Store the output of `gen_crack(cx,cy,strand_cnt,max_seg_length)` in `_update()`.
 
 Pass this into `draw_crack(crack,col)` in `_draw()`.
 
+## Return value
+For `gen_crack`:
+Table, formatted like so:
+```
+{
+   {centre x, centre y},
+
+   {
+      {{end1x, end1y}, {end2x, end2y}, {end3x, end3y}, ...},
+      {{end1x, end1y}, {end2x, end2y}, {end3x, end3y}, ...},
+   }
+}
+```
+
+Where:
+* `tbl[1]` is the centre x and y coordinates
+* `tbl[2]` is all the strands
+* `tbl[2][n]` is the nth strand's x and y coordinates
+
 ## Full function
 See annotated, formatted version [here](https://github.com/wsasaki01/pico8-lib/blob/main/crack/crack-full.lua).
